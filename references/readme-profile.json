@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 466｜Isometric Cutaway Cells: keeps the photograph and opens its space, figures and objects from above into geometric volumes and open cells on a warm grey-beige ground. Even-weight fineliner, no vanishing point, and hatching; large facades stay blank so depth comes only from local dense lines and a few solid-black accents. Monochrome ink, mid-high key, low in chroma and contrast, quiet and detached. Volumes slant on a diagonal and fill the lower half, weight on a low figure cell, one vertical line of small lettering at the upper left, and a title on the middle facade naming an object, action or place, any language, Chinese in simplified characters, same pen, no sentimental lines. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-466 or asks for an isometric cutaway, axonometric ink cells or a blank-facade title from a photo.",
+  "short_description": "剖切格间：把照片剖开成暖灰底上的等轴测白描小间，斜立面贴一行题签",
+  "zh-CN": {
+    "name": "剖切格间",
+    "tagline": "把照片剖开成暖灰底上的等轴测白描小间，斜立面贴一行题签。",
+    "look": "上半留着原照片，空间、人物和物件的样貌与光线都在，不往这里加字。下半是暖灰米色底上的等轴测白描：同一处空间从上方剖开，收成沿对角线斜排的几何体块和开敞小间，人物缩成小间里的小身影；线是针管笔一样等粗的单线，没有灭点，需要的地方加上排线，大块立面不着一线，层次只从局部密线和几处纯黑里浮出来。通篇只有单色墨线，中高调、低纯度、弱对比，安静而疏离。体块四周出血，铺满下半，重心在偏下的人物小间，左上角一行竖排小字压住分量，空白处不加装饰；中部斜立面上用同一支笔顺着透视写一行最大的题签，字取照片里的具体物件、动作或地点，语种不限，用到中文时写简体，不写感悟。",
+    "traits": [
+      "等轴测剖切小间",
+      "针管笔等粗单线",
+      "大块立面留白",
+      "暖灰米色底",
+      "斜立面透视题签"
+    ],
+    "good": [
+      "安静、空间看得清的画面：窗边读书的人、空着的和室、清晨的栈桥",
+      "一件能放进小间的东西：一辆自行车、一盆植物、一碗面、一只猫",
+      "小街、小楼和安静的室内，剖开以后仍认得出地方"
+    ],
+    "poor": [
+      "要在设计里留着照片色彩、灭点透视或写实渲染的需求",
+      "想把大立面铺满线条、给空白加装饰，或写一句感悟",
+      "挤在一起的人群、满是招牌的街，或没有物件也没有空间可放的画面"
+    ]
+  },
+  "en": {
+    "name": "Isometric Cutaway Cells",
+    "tagline": "Opens the photo into isometric ink cells on a warm grey-beige ground, with one title on a slanted facade.",
+    "look": "The upper half keeps the photograph: the place, the figures, the objects and the light stay, and no words are added there. The lower half is an isometric line drawing on a warm grey-beige ground, the same space cut open from above into geometric volumes and open cells slanting on a diagonal, figures reduced to small presences in the cells; the line is an even-weight fineliner with no vanishing point, hatched where the form needs it, and the large facade planes stay bare so depth comes only from local dense lines and a few solid black accents. The ink is monochrome, mid-high in key, low in chroma and low in contrast, quiet and detached. The volumes bleed off every edge and fill the lower half, the weight on the figure cell low in the frame, balanced by one vertical line of small lettering at the upper left, empty areas left undecorated; on the middle facade the same pen lays one title onto the plane in perspective, the largest lettering, naming a specific object, action or place, in any language, Chinese in simplified characters when Chinese is used, and with no sentimental line.",
+    "traits": [
+      "Isometric cutaway cells",
+      "Even-weight fineliner",
+      "Bare facade planes",
+      "Warm grey-beige ground",
+      "Perspective title on the facade"
+    ],
+    "good": [
+      "A quiet scene whose space reads clearly: a person reading by a window, an empty tatami room, a pier at dawn",
+      "One thing that can sit in a cell: a bicycle, a plant, a bowl of noodles, a cat",
+      "A small street, a small building or a quiet interior that is still recognisable once cut open"
+    ],
+    "poor": [
+      "Requests to keep the photograph's colour, a vanishing point or a realistic rendering in the design",
+      "Requests to cover the large facades with line, to decorate the empty areas, or to write a sentimental line",
+      "A dense crowd, a street full of signs, or a picture with no object and no space to place"
+    ]
+  },
+  "ja": {
+    "name": "軸測の小間",
+    "tagline": "写真の空間を上から切り開き、暖かな灰ベージュの地に等軸測の白描で置きます。",
+    "look": "上半分は元の写真のまま、場所と人物と物と光が残り、新しい文字は足しません。下半分は暖かな灰ベージュの地に、同じ空間を上から切り開いた等軸測の白描で、幾何の体塊と開いた小間が対角線に沿って斜めに並び、人物は小間の中の小さな人影になり、線は均一な太さの製図ペン、消失点はなく、必要なところだけハッチを入れ、大きな壁面は線を置かず、奥行きは部分的な密な線とところどころの黒ベタからだけ浮かびます。墨は単色で、明度は中高調、彩度は低く対比は弱く、静かで距離があります。体塊は周囲からはみ出して下半分を埋め、重さは下寄りの人物の小間に置き、左上の縦の小さな一行で釣り合い、余白に飾りは足さず、中央の斜めの壁面には同じペンで透視に乗せた題を一行、組の中でいちばん大きく書き、言葉は写真の具体的な物か動作か場所から取り、言語は問わず、中国語なら簡体字で、感想は書きません。",
+    "traits": [
+      "等軸測の切り開き小間",
+      "均一な製図ペン",
+      "線を置かない大きな壁",
+      "暖かな灰ベージュの地",
+      "斜め壁面の透視題"
+    ],
+    "good": [
+      "空間の読める静かな画面：窓辺で本を読む人、空の和室、夜明けの桟橋",
+      "小間に置ける一つのもの：自転車、植物、一杯の麺、猫",
+      "小さな路地、小さな建物、静かな室内など、切り開いても場所が分かる写真"
+    ],
+    "poor": [
+      "設計に写真の色、消失点、写実的な描き込みを残したい場合",
+      "大きな壁面を線で埋めたい、余白に飾りを足したい、感想の一文を書きたい場合",
+      "密集した人混み、看板の多い通り、置く物も空間もない画面"
+    ]
+  },
+  "ko": {
+    "name": "등각 절개",
+    "tagline": "사진 속 공간을 위에서 열어 따뜻한 회베이지 바닥에 등각 선묘의 칸으로 놓습니다.",
+    "look": "위쪽은 원래 사진으로, 장소와 사람과 물건과 빛이 남고 새 글자는 더하지 않습니다. 아래쪽은 따뜻한 회베이지 바닥 위의 등각 선묘로, 같은 공간을 위에서 열어 기하 덩어리와 열린 칸을 대각으로 비스듬히 놓고, 사람은 칸 안의 작은 모습이 되며, 선은 굵기가 일정한 제도펜에 소실점이 없고, 필요한 곳에만 해칭을 넣으며, 큰 벽면은 비워 두어 깊이가 부분적인 촘촘한 선과 몇 곳의 먹칠에서만 드러납니다. 먹색은 단색이고, 중간보다 밝으며, 채도는 낮고 대비는 약하고, 고요하고 거리감이 있습니다. 덩어리는 가장자리 밖으로 나가 아래쪽을 채우고, 무게는 아래쪽 사람 칸에 두며, 왼쪽 위의 세로 작은 한 줄이 균형을 잡고, 빈곳에는 장식을 넣지 않으며, 가운데 비스듬한 벽면에는 같은 펜으로 투시에 맞춘 제목을 한 줄, 무리 안에서 가장 크게 쓰고, 말은 사진 속 구체적인 물건이나 동작이나 장소에서 가져오고, 언어는 가리지 않으며, 중국어는 간체로 쓰고 감상은 적지 않습니다.",
+    "traits": [
+      "등각으로 연 칸",
+      "굵기 일정한 제도펜",
+      "비워 둔 큰 벽면",
+      "따뜻한 회베이지 바닥",
+      "비스듬한 벽의 투시 제목"
+    ],
+    "good": [
+      "공간이 읽히는 조용한 장면: 창가에서 책을 읽는 사람, 빈 다다미방, 새벽 잔교",
+      "칸에 놓을 수 있는 한 가지: 자전거, 화분, 국수 한 그릇, 고양이",
+      "작은 골목, 작은 건물, 조용한 실내처럼 열어도 장소가 남는 사진"
+    ],
+    "poor": [
+      "디자인에 사진 색, 소실점, 사실적인 묘사를 남기려는 경우",
+      "큰 벽면을 선으로 채우거나, 빈곳에 장식을 넣거나, 감상 한 줄을 쓰려는 경우",
+      "빼곡한 사람들, 간판이 많은 거리, 놓을 물건도 공간도 없는 화면"
+    ]
+  },
+  "ar": {
+    "name": "المقطع المحوري",
+    "tagline": "يفتح المكان في الصورة إلى خلايا حبر محورية على أرض رمادية دافئة، مع عنوان على واجهة مائلة.",
+    "look": "يبقى النصف العلوي الصورة كما التُقطت: المكان والأشخاص والأشياء والضوء، ومن دون كلمات جديدة. يفتح النصف السفلي المكان نفسه من أعلى على أرضية رمادية دافئة مائلة إلى البيج، في كتل هندسية وخلايا مفتوحة تميل على قطر، ويصغر الأشخاص إلى حضور صغير داخل الخلايا؛ الخط قلم تحبير بسمك واحد بلا نقطة تلاشٍ، مع تهشير حيث يلزم الشكل، وتبقى الواجهات الكبيرة بلا خط حتى يظهر العمق من خطوط كثيفة في مواضع محدودة ومن بضع لمسات سوداء مصمتة. الحبر لون واحد، بمفتاح متوسط إلى فاتح، وتشبع منخفض وتباين ضعيف، في هدوء وابتعاد. تخرج الكتل عن الأطراف وتملأ النصف السفلي، والثقل في خلية الشخص في الأسفل، يوازنه سطر صغير عمودي في أعلى اليسار، والفراغ بلا زخرفة؛ وعلى الواجهة المائلة في الوسط يُكتب بالقلم نفسه عنوان واحد ملتصق بالسطح في المنظور، وهو أكبر حروف المجموعة، من شيء أو فعل أو مكان محدد في الصورة، بأي لغة، والصينية إن استُعملت فبالمبسّط، وبلا عبارة وجدانية.",
+    "traits": [
+      "خلايا مقطوعة بمحور متساوٍ",
+      "قلم تحبير بسمك واحد",
+      "واجهات كبيرة بلا خط",
+      "أرضية رمادية دافئة",
+      "عنوان منظوري على الواجهة"
+    ],
+    "good": [
+      "مشهد هادئ يُقرأ مكانه: شخص يقرأ قرب نافذة، غرفة تاتامي فارغة، رصيف عند الفجر",
+      "شيء واحد يمكن أن يسكن خلية: دراجة، نبتة، وعاء نودلز، قطة",
+      "زقاق صغير أو مبنى صغير أو داخل هادئ يبقى معروفًا بعد فتحه"
+    ],
+    "poor": [
+      "طلب إبقاء لون الصورة أو نقطة التلاشي أو الرسم الواقعي في التصميم",
+      "طلب ملء الواجهات الكبيرة بالخطوط، أو زخرفة الفراغ، أو كتابة عبارة وجدانية",
+      "حشد كثيف، أو شارع مليء باللافتات، أو صورة بلا شيء ولا مكان يُوضع"
+    ]
+  }
+}
