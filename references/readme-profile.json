@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 466｜Isometric Cutaway Cells: keeps the photograph and opens its space, figures and objects from above into geometric volumes and open cells on a warm grey-beige ground. Even-weight fineliner, no vanishing point, and hatching; large facades stay blank so depth comes only from local dense lines and a few solid-black accents. Monochrome ink, mid-high key, low in chroma and contrast, quiet and detached. Volumes slant on a diagonal and fill the lower half, weight on a low figure cell, one vertical line of small lettering at the upper left, and a title on the middle facade naming an object, action or place, any language, Chinese in simplified characters, same pen, no sentimental lines. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-466 or asks for an isometric cutaway, axonometric ink cells or a blank-facade title from a photo.",
-  "short_description": "剖切格间：把照片剖开成暖灰底上的等轴测白描小间，斜立面贴一行题签",
+  "short_description": "斜墙上的大字·等轴测投影·建筑剖面图：把照片剖开成暖灰底上的等轴测白描小间，斜立面贴一行题签",
   "zh-CN": {
-    "name": "剖切格间",
+    "name": "斜墙上的大字·等轴测投影·建筑剖面图",
+    "old_name": "剖切格间",
+    "open": "一道长墙斜穿画面，大字就写在墙上，旁边切出一格格米灰小间。空屋或一碗面，掀了屋顶都能画成建筑剖面。",
+    "points": [
+      {
+        "title": "一点纯黑接住眼睛",
+        "text": "黑白湖面那张，暖米灰底上满是细墨线，栈道上多出来的小人却涂成纯黑。眼睛读完斜墙上的大字，往下就碰到这个小黑点，再顺着木板走向右上。",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "一碗面长出整间店",
+        "text": "等粗的细墨线搭出隔间，把一碗拉面扩成整间店。隔墙和竹帘铺满密排线，斜墙和吧台桌面却大片空着。厨师和食客的白衣服也留着亮，后厨和吧台挨着也不乱。",
+        "sample": "sample-04.png"
+      }
+    ],
+    "trick": "提示词里的「无灭点轴测投影」，管的是平行线不往远处收拢。自己写时配上「俯瞰剖切」，让大块墙面空着，场景就能整齐铺开。",
+    "trick_prompt": "暖米灰底针管笔白描，无灭点轴测投影，俯瞰剖切出斜排格间；大块墙面留空，靠密排线与零星纯黑出层次。",
+    "when": "老巷、空和室、木栈道都好用。拿一碗面或绿萝去试，也能搭出整间店或办公室。",
     "tagline": "把照片剖开成暖灰底上的等轴测白描小间，斜立面贴一行题签。",
     "look": "上半留着原照片，空间、人物和物件的样貌与光线都在，不往这里加字。下半是暖灰米色底上的等轴测白描：同一处空间从上方剖开，收成沿对角线斜排的几何体块和开敞小间，人物缩成小间里的小身影；线是针管笔一样等粗的单线，没有灭点，需要的地方加上排线，大块立面不着一线，层次只从局部密线和几处纯黑里浮出来。通篇只有单色墨线，中高调、低纯度、弱对比，安静而疏离。体块四周出血，铺满下半，重心在偏下的人物小间，左上角一行竖排小字压住分量，空白处不加装饰；中部斜立面上用同一支笔顺着透视写一行最大的题签，字取照片里的具体物件、动作或地点，语种不限，用到中文时写简体，不写感悟。",
     "traits": [

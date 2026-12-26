@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 466"
-  short_description: "剖切格间：把照片剖开成暖灰底上的等轴测白描小间，斜立面贴一行题签"
+  short_description: "斜墙上的大字·等轴测投影·建筑剖面图：把照片剖开成暖灰底上的等轴测白描小间，斜立面贴一行题签"
   default_prompt: "Use $xxd-panel-466 to turn my photo into Isometric Cutaway Cells artwork."
